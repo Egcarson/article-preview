@@ -1,0 +1,12 @@
+:root {
+  /* COLOR VARIABLES */
+  --very-Dark-Grayish-Blue: hsl(217, 19%, 35%);
+  --desaturated-Dark-Blue: hsl(214, 17%, 51%);
+  --grayish-Blue: hsl(212, 23%, 69%);
+  --light-Grayish-Blue: hsl(210, 46%, 95%);
+
+  /* TYPOGRAPHY (FONTS AND SIZES) */
+  --primary-font: "Manrope", sans-serif;
+  --font-weight-bold: 700;
+  --font-weight-medium: 500;
+}
