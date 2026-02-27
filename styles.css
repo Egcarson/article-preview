@@ -62,14 +62,14 @@ body {
 
 .container-right--title {
   color: var(--very-Dark-Grayish-Blue);
-  font-size: 23px;
+  font-size: 21px;
   letter-spacing: 0.25;
   font-weight: var(--font-weight-bold);
-  margin-bottom: 15px;
+  margin-bottom: 12px;
 }
 
 .container-right--paragraph {
-  font-size: 14px;
+  font-size: 13px;
   letter-spacing: 0.5px;
   font-weight: var(--font-weight-medium);
   color: var(--desaturated-Dark-Blue);
